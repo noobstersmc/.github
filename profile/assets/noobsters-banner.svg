@@ -1,0 +1,61 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="80" y1="40" x2="1200" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1220"/>
+      <stop offset="1" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="250" y1="140" x2="970" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F59E0B"/>
+      <stop offset="0.55" stop-color="#FB7185"/>
+      <stop offset="1" stop-color="#10B981"/>
+    </linearGradient>
+    <filter id="blur" x="0" y="0" width="1280" height="640" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="48"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="640" rx="36" fill="url(#bg)"/>
+
+  <g opacity="0.35" filter="url(#blur)">
+    <circle cx="340" cy="120" r="120" fill="#F59E0B"/>
+    <circle cx="980" cy="170" r="140" fill="#FB7185"/>
+    <circle cx="700" cy="560" r="170" fill="#10B981"/>
+  </g>
+
+  <rect x="48" y="48" width="1184" height="544" rx="28" stroke="url(#accent)" stroke-opacity="0.45"/>
+
+  <g opacity="0.12">
+    <path d="M80 160H1200M80 240H1200M80 320H1200M80 400H1200M80 480H1200" stroke="white"/>
+    <path d="M220 80V560M360 80V560M500 80V560M640 80V560M780 80V560M920 80V560M1060 80V560" stroke="white"/>
+  </g>
+
+  <rect x="90" y="88" width="156" height="38" rx="19" fill="#111827" stroke="#334155"/>
+  <circle cx="116" cy="107" r="6" fill="#F59E0B"/>
+  <text x="132" y="112" fill="#E5E7EB" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="1.6">ALPHA</text>
+
+  <text x="90" y="226" fill="white" font-family="Arial, sans-serif" font-size="72" font-weight="800" letter-spacing="-1.2">
+    NOOBSTERS
+  </text>
+  <text x="90" y="284" fill="#D1D5DB" font-family="Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="1.6">
+    ON-DEMAND GAME INFRASTRUCTURE
+  </text>
+
+  <text x="90" y="352" fill="#9CA3AF" font-family="Arial, sans-serif" font-size="21" font-weight="500">
+    Enterprise-grade Minecraft nodes with global routing and automation-first operations.
+  </text>
+
+  <g>
+    <rect x="90" y="410" width="175" height="52" rx="14" fill="#111827" stroke="#374151"/>
+    <text x="110" y="442" fill="#F9FAFB" font-family="Arial, sans-serif" font-size="16" font-weight="700">32 Regions</text>
+
+    <rect x="286" y="410" width="200" height="52" rx="14" fill="#111827" stroke="#374151"/>
+    <text x="306" y="442" fill="#F9FAFB" font-family="Arial, sans-serif" font-size="16" font-weight="700">99.999% SLA</text>
+
+    <rect x="507" y="410" width="200" height="52" rx="14" fill="#111827" stroke="#374151"/>
+    <text x="527" y="442" fill="#F9FAFB" font-family="Arial, sans-serif" font-size="16" font-weight="700">Edge Anycast</text>
+  </g>
+
+  <text x="90" y="526" fill="#F59E0B" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="1.4">
+    ROADMAP: Q2 2026 - Q4 2026 - 2027 SCALE
+  </text>
+</svg>
